@@ -1,0 +1,6 @@
+{
+  "name": "Loknath Billing",
+  "description": "Billing, GST invoicing, inventory, ledger, payments, returns, reports, and cloud backup for Jay Baba Loknath Food Products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
